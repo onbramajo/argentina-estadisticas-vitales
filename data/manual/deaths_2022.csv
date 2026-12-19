@@ -1,0 +1,50 @@
+sex,age,deaths,note
+male,0,2309,Anuario 2022 Cuadros 21/21A/21B varones
+male,1,570,Anuario 2022 Cuadros 21/21A/21B varones
+male,5,385,Anuario 2022 Cuadros 21/21A/21B varones
+male,10,458,Anuario 2022 Cuadros 21/21A/21B varones
+male,15,1400,Anuario 2022 Cuadros 21/21A/21B varones
+male,20,2203,Anuario 2022 Cuadros 21/21A/21B varones
+male,25,2502,Anuario 2022 Cuadros 21/21A/21B varones
+male,30,2616,Anuario 2022 Cuadros 21/21A/21B varones
+male,35,2774,Anuario 2022 Cuadros 21/21A/21B varones
+male,40,3999,Anuario 2022 Cuadros 21/21A/21B varones
+male,45,5168,Anuario 2022 Cuadros 21/21A/21B varones
+male,50,7523,Anuario 2022 Cuadros 21/21A/21B varones
+male,55,10749,Anuario 2022 Cuadros 21/21A/21B varones
+male,60,15723,Anuario 2022 Cuadros 21/21A/21B varones
+male,65,22024,Anuario 2022 Cuadros 21/21A/21B varones
+male,70,26685,Anuario 2022 Cuadros 21/21A/21B varones
+male,75,28346,Anuario 2022 Cuadros 21/21A/21B varones
+male,80,26228,Anuario 2022 Cuadros 21/21A/21B varones
+male,85,37139,Anuario 2022 Cuadros 21/21A/21B varones
+male,NA,655,Anuario 2022 Cuadros 21/21A/21B varones sin especificar
+female,0,1846,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,1,462,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,5,325,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,10,445,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,15,738,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,20,902,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,25,1112,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,30,1396,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,35,1909,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,40,2754,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,45,3534,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,50,4735,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,55,6618,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,60,10004,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,65,14122,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,70,19417,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,75,24557,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,80,29332,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,85,73082,Anuario 2022 Cuadros 21/21A/21B mujeres
+female,NA,343,Anuario 2022 Cuadros 21/21A/21B mujeres sin especificar
+unknown,0,7,Anuario 2022 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,20,1,Anuario 2022 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,60,1,Anuario 2022 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,65,4,Anuario 2022 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,70,2,Anuario 2022 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,75,3,Anuario 2022 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,80,1,Anuario 2022 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,85,6,Anuario 2022 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,NA,1,Anuario 2022 Cuadros 21/21A/21B ambos minus varones minus mujeres

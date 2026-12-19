@@ -1,6 +1,3 @@
-# argentina-estadisticas-vitales
-analisis anual de las estadisticas vitales de argentina desde 2022
-
 # Esperanza de vida y fecundidad en Argentina, 2022-2025
 
 Código en R para estimar, con las estadísticas vitales de la DEIS (Ministerio de Salud):
@@ -81,7 +78,7 @@ Cada tabla transcripta se verificó contra los totales publicados; los controles
 3. Agregar la población del año en `data/manual/population_AÑO.csv`.
 4. Correr `Rscript main.R`.
 
-## Atención a esto: 
+## Cautelas
 
 - Los datos de 2025 son provisorios: no todas las jurisdicciones enviaron su información a tiempo.
 - Muchas defunciones respiratorias y circulatorias tienen códigos poco específicos (neumonía sin especificar J18, insuficiencia respiratoria J96, insuficiencia cardíaca I50), y las mal definidas (R00-R99) aumentaron en 2024. Parte de los cambios por causa puede reflejar la calidad de la certificación.

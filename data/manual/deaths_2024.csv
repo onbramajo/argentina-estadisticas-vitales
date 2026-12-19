@@ -1,0 +1,57 @@
+sex,age,deaths,note
+male,0,1956,Anuario 2024 Cuadros 21/21A/21B varones
+male,1,399,Anuario 2024 Cuadros 21/21A/21B varones
+male,5,283,Anuario 2024 Cuadros 21/21A/21B varones
+male,10,457,Anuario 2024 Cuadros 21/21A/21B varones
+male,15,1344,Anuario 2024 Cuadros 21/21A/21B varones
+male,20,2022,Anuario 2024 Cuadros 21/21A/21B varones
+male,25,2396,Anuario 2024 Cuadros 21/21A/21B varones
+male,30,2569,Anuario 2024 Cuadros 21/21A/21B varones
+male,35,2930,Anuario 2024 Cuadros 21/21A/21B varones
+male,40,3737,Anuario 2024 Cuadros 21/21A/21B varones
+male,45,5096,Anuario 2024 Cuadros 21/21A/21B varones
+male,50,7081,Anuario 2024 Cuadros 21/21A/21B varones
+male,55,9706,Anuario 2024 Cuadros 21/21A/21B varones
+male,60,14607,Anuario 2024 Cuadros 21/21A/21B varones
+male,65,20581,Anuario 2024 Cuadros 21/21A/21B varones
+male,70,25106,Anuario 2024 Cuadros 21/21A/21B varones
+male,75,27464,Anuario 2024 Cuadros 21/21A/21B varones
+male,80,25547,Anuario 2024 Cuadros 21/21A/21B varones
+male,85,34454,Anuario 2024 Cuadros 21/21A/21B varones
+male,NA,1015,Anuario 2024 Cuadros 21/21A/21B varones sin especificar
+female,0,1555,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,1,316,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,5,271,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,10,357,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,15,650,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,20,852,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,25,1108,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,30,1465,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,35,1961,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,40,2758,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,45,3662,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,50,4716,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,55,6447,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,60,9476,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,65,13500,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,70,18735,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,75,23623,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,80,28580,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,85,67187,Anuario 2024 Cuadros 21/21A/21B mujeres
+female,NA,380,Anuario 2024 Cuadros 21/21A/21B mujeres sin especificar
+unknown,0,2,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,15,1,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,20,1,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,30,1,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,35,1,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,40,2,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,45,1,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,50,1,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,55,1,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,60,2,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,65,5,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,70,1,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,75,6,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,80,2,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,85,7,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,NA,22,Anuario 2024 Cuadros 21/21A/21B ambos minus varones minus mujeres

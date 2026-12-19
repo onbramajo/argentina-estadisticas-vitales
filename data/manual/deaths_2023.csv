@@ -1,0 +1,54 @@
+sex,age,deaths,note
+male,0,2059,Anuario 2023 Cuadros 21/21A/21B varones
+male,1,431,Anuario 2023 Cuadros 21/21A/21B varones
+male,5,340,Anuario 2023 Cuadros 21/21A/21B varones
+male,10,417,Anuario 2023 Cuadros 21/21A/21B varones
+male,15,1360,Anuario 2023 Cuadros 21/21A/21B varones
+male,20,2195,Anuario 2023 Cuadros 21/21A/21B varones
+male,25,2423,Anuario 2023 Cuadros 21/21A/21B varones
+male,30,2559,Anuario 2023 Cuadros 21/21A/21B varones
+male,35,2706,Anuario 2023 Cuadros 21/21A/21B varones
+male,40,3737,Anuario 2023 Cuadros 21/21A/21B varones
+male,45,5043,Anuario 2023 Cuadros 21/21A/21B varones
+male,50,6915,Anuario 2023 Cuadros 21/21A/21B varones
+male,55,9785,Anuario 2023 Cuadros 21/21A/21B varones
+male,60,14359,Anuario 2023 Cuadros 21/21A/21B varones
+male,65,19694,Anuario 2023 Cuadros 21/21A/21B varones
+male,70,23932,Anuario 2023 Cuadros 21/21A/21B varones
+male,75,25237,Anuario 2023 Cuadros 21/21A/21B varones
+male,80,23286,Anuario 2023 Cuadros 21/21A/21B varones
+male,85,31403,Anuario 2023 Cuadros 21/21A/21B varones
+male,NA,1002,Anuario 2023 Cuadros 21/21A/21B varones sin especificar
+female,0,1626,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,1,390,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,5,286,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,10,370,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,15,642,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,20,814,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,25,1095,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,30,1362,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,35,1760,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,40,2656,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,45,3555,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,50,4430,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,55,6040,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,60,9114,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,65,13006,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,70,17353,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,75,22124,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,80,26324,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,85,61146,Anuario 2023 Cuadros 21/21A/21B mujeres
+female,NA,397,Anuario 2023 Cuadros 21/21A/21B mujeres sin especificar
+unknown,0,4,Anuario 2023 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,1,1,Anuario 2023 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,20,1,Anuario 2023 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,35,1,Anuario 2023 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,50,3,Anuario 2023 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,55,2,Anuario 2023 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,60,1,Anuario 2023 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,65,2,Anuario 2023 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,70,4,Anuario 2023 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,75,5,Anuario 2023 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,80,5,Anuario 2023 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,85,1,Anuario 2023 Cuadros 21/21A/21B ambos minus varones minus mujeres
+unknown,NA,25,Anuario 2023 Cuadros 21/21A/21B ambos minus varones minus mujeres

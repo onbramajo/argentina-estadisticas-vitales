@@ -1,0 +1,379 @@
+"year","sex","cause","deaths"
+2019,"both","COVID-19",0
+2020,"both","COVID-19",53222
+2021,"both","COVID-19",84698
+2022,"both","COVID-19",23852
+2023,"both","COVID-19",2228
+2024,"both","COVID-19",791
+2025,"both","COVID-19",206
+2019,"both","Sepsis",11125
+2020,"both","Sepsis",9812
+2021,"both","Sepsis",12370
+2022,"both","Sepsis",14751
+2023,"both","Sepsis",15827
+2024,"both","Sepsis",17474
+2025,"both","Sepsis",17516
+2019,"both","Other infectious",3433
+2020,"both","Other infectious",3099
+2021,"both","Other infectious",3245
+2022,"both","Other infectious",3343
+2023,"both","Other infectious",3585
+2024,"both","Other infectious",4634
+2025,"both","Other infectious",3264
+2019,"both","Neoplasms",64997
+2020,"both","Neoplasms",61740
+2021,"both","Neoplasms",62364
+2022,"both","Neoplasms",61980
+2023,"both","Neoplasms",62460
+2024,"both","Neoplasms",62572
+2025,"both","Neoplasms",61914
+2019,"both","Diabetes, nutritional, metabolic",12376
+2020,"both","Diabetes, nutritional, metabolic",12515
+2021,"both","Diabetes, nutritional, metabolic",12751
+2022,"both","Diabetes, nutritional, metabolic",12973
+2023,"both","Diabetes, nutritional, metabolic",11278
+2024,"both","Diabetes, nutritional, metabolic",12127
+2025,"both","Diabetes, nutritional, metabolic",10947
+2019,"both","Nervous, mental, Alzheimer",4929
+2020,"both","Nervous, mental, Alzheimer",4228
+2021,"both","Nervous, mental, Alzheimer",4282
+2022,"both","Nervous, mental, Alzheimer",4783
+2023,"both","Nervous, mental, Alzheimer",4020
+2024,"both","Nervous, mental, Alzheimer",3963
+2025,"both","Nervous, mental, Alzheimer",3504
+2019,"both","Ischaemic heart disease",21869
+2020,"both","Ischaemic heart disease",22857
+2021,"both","Ischaemic heart disease",24787
+2022,"both","Ischaemic heart disease",24639
+2023,"both","Ischaemic heart disease",21681
+2024,"both","Ischaemic heart disease",22841
+2025,"both","Ischaemic heart disease",21048
+2019,"both","Heart failure",23745
+2020,"both","Heart failure",24008
+2021,"both","Heart failure",27973
+2022,"both","Heart failure",28418
+2023,"both","Heart failure",24892
+2024,"both","Heart failure",26404
+2025,"both","Heart failure",24529
+2019,"both","Cerebrovascular",18975
+2020,"both","Cerebrovascular",17728
+2021,"both","Cerebrovascular",18612
+2022,"both","Cerebrovascular",18564
+2023,"both","Cerebrovascular",16957
+2024,"both","Cerebrovascular",17783
+2025,"both","Cerebrovascular",16806
+2019,"both","Other circulatory",32675
+2020,"both","Other circulatory",32638
+2021,"both","Other circulatory",36031
+2022,"both","Other circulatory",38441
+2023,"both","Other circulatory",35924
+2024,"both","Other circulatory",38102
+2025,"both","Other circulatory",33475
+2019,"both","Pneumonia and influenza",32541
+2020,"both","Pneumonia and influenza",27483
+2021,"both","Pneumonia and influenza",33812
+2022,"both","Pneumonia and influenza",39575
+2023,"both","Pneumonia and influenza",35301
+2024,"both","Pneumonia and influenza",40693
+2025,"both","Pneumonia and influenza",36939
+2019,"both","Other respiratory",29438
+2020,"both","Other respiratory",27118
+2021,"both","Other respiratory",29206
+2022,"both","Other respiratory",35123
+2023,"both","Other respiratory",32416
+2024,"both","Other respiratory",36830
+2025,"both","Other respiratory",34795
+2019,"both","Digestive and liver",7203
+2020,"both","Digestive and liver",7111
+2021,"both","Digestive and liver",7621
+2022,"both","Digestive and liver",7173
+2023,"both","Digestive and liver",6917
+2024,"both","Digestive and liver",6635
+2025,"both","Digestive and liver",6771
+2019,"both","Urinary",13676
+2020,"both","Urinary",12342
+2021,"both","Urinary",14138
+2022,"both","Urinary",15187
+2023,"both","Urinary",14625
+2024,"both","Urinary",15056
+2025,"both","Urinary",14184
+2019,"both","Maternal, perinatal, congenital",5194
+2020,"both","Maternal, perinatal, congenital",4305
+2021,"both","Maternal, perinatal, congenital",4325
+2022,"both","Maternal, perinatal, congenital",3932
+2023,"both","Maternal, perinatal, congenital",3554
+2024,"both","Maternal, perinatal, congenital",3600
+2025,"both","Maternal, perinatal, congenital",3216
+2019,"both","External causes",18279
+2020,"both","External causes",15641
+2021,"both","External causes",17158
+2022,"both","External causes",17803
+2023,"both","External causes",17991
+2024,"both","External causes",18050
+2025,"both","External causes",17793
+2019,"both","Other defined causes",18022
+2020,"both","Other defined causes",16738
+2021,"both","Other defined causes",18068
+2022,"both","Other defined causes",19306
+2023,"both","Other defined causes",18605
+2024,"both","Other defined causes",19688
+2025,"both","Other defined causes",18599
+2019,"both","Ill-defined (R00-R99)",23251
+2020,"both","Ill-defined (R00-R99)",23634
+2021,"both","Ill-defined (R00-R99)",25358
+2022,"both","Ill-defined (R00-R99)",27272
+2023,"both","Ill-defined (R00-R99)",25167
+2024,"both","Ill-defined (R00-R99)",29162
+2025,"both","Ill-defined (R00-R99)",28988
+2019,"female","COVID-19",0
+2020,"female","COVID-19",22713
+2021,"female","COVID-19",35708
+2022,"female","COVID-19",11353
+2023,"female","COVID-19",1061
+2024,"female","COVID-19",368
+2025,"female","COVID-19",99
+2019,"female","Sepsis",5887
+2020,"female","Sepsis",5088
+2021,"female","Sepsis",6290
+2022,"female","Sepsis",7762
+2023,"female","Sepsis",8221
+2024,"female","Sepsis",9109
+2025,"female","Sepsis",9051
+2019,"female","Other infectious",1393
+2020,"female","Other infectious",1257
+2021,"female","Other infectious",1228
+2022,"female","Other infectious",1377
+2023,"female","Other infectious",1478
+2024,"female","Other infectious",1949
+2025,"female","Other infectious",1241
+2019,"female","Neoplasms",31605
+2020,"female","Neoplasms",30101
+2021,"female","Neoplasms",30850
+2022,"female","Neoplasms",30755
+2023,"female","Neoplasms",31224
+2024,"female","Neoplasms",31350
+2025,"female","Neoplasms",31005
+2019,"female","Diabetes, nutritional, metabolic",6092
+2020,"female","Diabetes, nutritional, metabolic",6127
+2021,"female","Diabetes, nutritional, metabolic",6251
+2022,"female","Diabetes, nutritional, metabolic",6536
+2023,"female","Diabetes, nutritional, metabolic",5553
+2024,"female","Diabetes, nutritional, metabolic",5930
+2025,"female","Diabetes, nutritional, metabolic",5235
+2019,"female","Nervous, mental, Alzheimer",3058
+2020,"female","Nervous, mental, Alzheimer",2654
+2021,"female","Nervous, mental, Alzheimer",2692
+2022,"female","Nervous, mental, Alzheimer",3106
+2023,"female","Nervous, mental, Alzheimer",2484
+2024,"female","Nervous, mental, Alzheimer",2509
+2025,"female","Nervous, mental, Alzheimer",2219
+2019,"female","Ischaemic heart disease",8976
+2020,"female","Ischaemic heart disease",9778
+2021,"female","Ischaemic heart disease",10576
+2022,"female","Ischaemic heart disease",10689
+2023,"female","Ischaemic heart disease",9000
+2024,"female","Ischaemic heart disease",9592
+2025,"female","Ischaemic heart disease",8521
+2019,"female","Heart failure",13056
+2020,"female","Heart failure",12889
+2021,"female","Heart failure",15289
+2022,"female","Heart failure",15969
+2023,"female","Heart failure",13571
+2024,"female","Heart failure",14435
+2025,"female","Heart failure",13084
+2019,"female","Cerebrovascular",9526
+2020,"female","Cerebrovascular",8620
+2021,"female","Cerebrovascular",9220
+2022,"female","Cerebrovascular",9226
+2023,"female","Cerebrovascular",8276
+2024,"female","Cerebrovascular",8663
+2025,"female","Cerebrovascular",8196
+2019,"female","Other circulatory",16972
+2020,"female","Other circulatory",16849
+2021,"female","Other circulatory",18848
+2022,"female","Other circulatory",20253
+2023,"female","Other circulatory",18570
+2024,"female","Other circulatory",19864
+2025,"female","Other circulatory",16918
+2019,"female","Pneumonia and influenza",17040
+2020,"female","Pneumonia and influenza",13516
+2021,"female","Pneumonia and influenza",16538
+2022,"female","Pneumonia and influenza",21139
+2023,"female","Pneumonia and influenza",18770
+2024,"female","Pneumonia and influenza",22001
+2025,"female","Pneumonia and influenza",19688
+2019,"female","Other respiratory",15009
+2020,"female","Other respiratory",13373
+2021,"female","Other respiratory",14678
+2022,"female","Other respiratory",18404
+2023,"female","Other respiratory",16965
+2024,"female","Other respiratory",19258
+2025,"female","Other respiratory",18348
+2019,"female","Digestive and liver",2497
+2020,"female","Digestive and liver",2362
+2021,"female","Digestive and liver",2608
+2022,"female","Digestive and liver",2506
+2023,"female","Digestive and liver",2473
+2024,"female","Digestive and liver",2506
+2025,"female","Digestive and liver",2610
+2019,"female","Urinary",7213
+2020,"female","Urinary",6348
+2021,"female","Urinary",7287
+2022,"female","Urinary",8039
+2023,"female","Urinary",7763
+2024,"female","Urinary",7992
+2025,"female","Urinary",7210
+2019,"female","Maternal, perinatal, congenital",2382
+2020,"female","Maternal, perinatal, congenital",2021
+2021,"female","Maternal, perinatal, congenital",2150
+2022,"female","Maternal, perinatal, congenital",1885
+2023,"female","Maternal, perinatal, congenital",1708
+2024,"female","Maternal, perinatal, congenital",1756
+2025,"female","Maternal, perinatal, congenital",1572
+2019,"female","External causes",4760
+2020,"female","External causes",3882
+2021,"female","External causes",4485
+2022,"female","External causes",4825
+2023,"female","External causes",4909
+2024,"female","External causes",5089
+2025,"female","External causes",4854
+2019,"female","Other defined causes",9313
+2020,"female","Other defined causes",8492
+2021,"female","Other defined causes",9227
+2022,"female","Other defined causes",9947
+2023,"female","Other defined causes",9676
+2024,"female","Other defined causes",10162
+2025,"female","Other defined causes",9602
+2019,"female","Ill-defined (R00-R99)",11506
+2020,"female","Ill-defined (R00-R99)",11586
+2021,"female","Ill-defined (R00-R99)",12663
+2022,"female","Ill-defined (R00-R99)",13862
+2023,"female","Ill-defined (R00-R99)",12788
+2024,"female","Ill-defined (R00-R99)",15066
+2025,"female","Ill-defined (R00-R99)",14851
+2019,"male","COVID-19",0
+2020,"male","COVID-19",30165
+2021,"male","COVID-19",48482
+2022,"male","COVID-19",12497
+2023,"male","COVID-19",1167
+2024,"male","COVID-19",423
+2025,"male","COVID-19",107
+2019,"male","Sepsis",5199
+2020,"male","Sepsis",4623
+2021,"male","Sepsis",5988
+2022,"male","Sepsis",6989
+2023,"male","Sepsis",7606
+2024,"male","Sepsis",8363
+2025,"male","Sepsis",8465
+2019,"male","Other infectious",2030
+2020,"male","Other infectious",1813
+2021,"male","Other infectious",1999
+2022,"male","Other infectious",1966
+2023,"male","Other infectious",2106
+2024,"male","Other infectious",2680
+2025,"male","Other infectious",2023
+2019,"male","Neoplasms",33175
+2020,"male","Neoplasms",31255
+2021,"male","Neoplasms",31218
+2022,"male","Neoplasms",31223
+2023,"male","Neoplasms",31235
+2024,"male","Neoplasms",31217
+2025,"male","Neoplasms",30909
+2019,"male","Diabetes, nutritional, metabolic",6241
+2020,"male","Diabetes, nutritional, metabolic",6289
+2021,"male","Diabetes, nutritional, metabolic",6439
+2022,"male","Diabetes, nutritional, metabolic",6436
+2023,"male","Diabetes, nutritional, metabolic",5725
+2024,"male","Diabetes, nutritional, metabolic",6196
+2025,"male","Diabetes, nutritional, metabolic",5712
+2019,"male","Nervous, mental, Alzheimer",1852
+2020,"male","Nervous, mental, Alzheimer",1567
+2021,"male","Nervous, mental, Alzheimer",1570
+2022,"male","Nervous, mental, Alzheimer",1677
+2023,"male","Nervous, mental, Alzheimer",1536
+2024,"male","Nervous, mental, Alzheimer",1454
+2025,"male","Nervous, mental, Alzheimer",1285
+2019,"male","Ischaemic heart disease",12803
+2020,"male","Ischaemic heart disease",12882
+2021,"male","Ischaemic heart disease",14059
+2022,"male","Ischaemic heart disease",13949
+2023,"male","Ischaemic heart disease",12678
+2024,"male","Ischaemic heart disease",13244
+2025,"male","Ischaemic heart disease",12527
+2019,"male","Heart failure",10609
+2020,"male","Heart failure",10762
+2021,"male","Heart failure",12372
+2022,"male","Heart failure",12447
+2023,"male","Heart failure",11316
+2024,"male","Heart failure",11964
+2025,"male","Heart failure",11445
+2019,"male","Cerebrovascular",9379
+2020,"male","Cerebrovascular",8948
+2021,"male","Cerebrovascular",9293
+2022,"male","Cerebrovascular",9338
+2023,"male","Cerebrovascular",8678
+2024,"male","Cerebrovascular",9118
+2025,"male","Cerebrovascular",8610
+2019,"male","Other circulatory",15611
+2020,"male","Other circulatory",15531
+2021,"male","Other circulatory",16977
+2022,"male","Other circulatory",18187
+2023,"male","Other circulatory",17353
+2024,"male","Other circulatory",18237
+2025,"male","Other circulatory",16557
+2019,"male","Pneumonia and influenza",15402
+2020,"male","Pneumonia and influenza",13664
+2021,"male","Pneumonia and influenza",17022
+2022,"male","Pneumonia and influenza",18435
+2023,"male","Pneumonia and influenza",16529
+2024,"male","Pneumonia and influenza",18688
+2025,"male","Pneumonia and influenza",17251
+2019,"male","Other respiratory",14290
+2020,"male","Other respiratory",13409
+2021,"male","Other respiratory",14325
+2022,"male","Other respiratory",16719
+2023,"male","Other respiratory",15448
+2024,"male","Other respiratory",17568
+2025,"male","Other respiratory",16447
+2019,"male","Digestive and liver",4681
+2020,"male","Digestive and liver",4682
+2021,"male","Digestive and liver",4961
+2022,"male","Digestive and liver",4667
+2023,"male","Digestive and liver",4443
+2024,"male","Digestive and liver",4127
+2025,"male","Digestive and liver",4161
+2019,"male","Urinary",6426
+2020,"male","Urinary",5898
+2021,"male","Urinary",6741
+2022,"male","Urinary",7147
+2023,"male","Urinary",6858
+2024,"male","Urinary",7063
+2025,"male","Urinary",6974
+2019,"male","Maternal, perinatal, congenital",2803
+2020,"male","Maternal, perinatal, congenital",2258
+2021,"male","Maternal, perinatal, congenital",2164
+2022,"male","Maternal, perinatal, congenital",2043
+2023,"male","Maternal, perinatal, congenital",1845
+2024,"male","Maternal, perinatal, congenital",1843
+2025,"male","Maternal, perinatal, congenital",1644
+2019,"male","External causes",13460
+2020,"male","External causes",11595
+2021,"male","External causes",12514
+2022,"male","External causes",12977
+2023,"male","External causes",13070
+2024,"male","External causes",12950
+2025,"male","External causes",12939
+2019,"male","Other defined causes",8658
+2020,"male","Other defined causes",8121
+2021,"male","Other defined causes",8733
+2022,"male","Other defined causes",9359
+2023,"male","Other defined causes",8926
+2024,"male","Other defined causes",9525
+2025,"male","Other defined causes",8997
+2019,"male","Ill-defined (R00-R99)",11624
+2020,"male","Ill-defined (R00-R99)",11931
+2021,"male","Ill-defined (R00-R99)",12586
+2022,"male","Ill-defined (R00-R99)",13400
+2023,"male","Ill-defined (R00-R99)",12364
+2024,"male","Ill-defined (R00-R99)",14090
+2025,"male","Ill-defined (R00-R99)",14137

@@ -1,0 +1,48 @@
+sex,age,deaths,note
+male,0,1790,Cuadro 21A
+male,1,396,Cuadro 21A
+male,5,246,Cuadro 21A
+male,10,429,Cuadro 21A
+male,15,1281,Cuadro 21A
+male,20,1970,Cuadro 21A
+male,25,2314,Cuadro 21A
+male,30,2704,Cuadro 21A
+male,35,2940,Cuadro 21A
+male,40,3642,Cuadro 21A
+male,45,5361,Cuadro 21A
+male,50,7111,Cuadro 21A
+male,55,9749,Cuadro 21A
+male,60,14107,Cuadro 21A
+male,65,19789,Cuadro 21A
+male,70,24004,Cuadro 21A
+male,75,26164,Cuadro 21A
+male,80,23942,Cuadro 21A
+male,85,31338,Cuadro 21A
+male,NA,913,Cuadro 21A sin especificar
+female,0,1433,Cuadro 21B
+female,1,329,Cuadro 21B
+female,5,214,Cuadro 21B
+female,10,300,Cuadro 21B
+female,15,599,Cuadro 21B
+female,20,749,Cuadro 21B
+female,25,1042,Cuadro 21B
+female,30,1421,Cuadro 21B
+female,35,1801,Cuadro 21B
+female,40,2591,Cuadro 21B
+female,45,3640,Cuadro 21B
+female,50,4661,Cuadro 21B
+female,55,6132,Cuadro 21B
+female,60,9164,Cuadro 21B
+female,65,12799,Cuadro 21B
+female,70,17382,Cuadro 21B
+female,75,22291,Cuadro 21B
+female,80,26751,Cuadro 21B
+female,85,60656,Cuadro 21B
+female,NA,349,Cuadro 21B sin especificar
+unknown,0,2,Cuadro 21 minus 21A minus 21B
+unknown,20,1,Cuadro 21 minus 21A minus 21B
+unknown,65,1,Cuadro 21 minus 21A minus 21B
+unknown,70,1,Cuadro 21 minus 21A minus 21B
+unknown,80,1,Cuadro 21 minus 21A minus 21B
+unknown,85,2,Cuadro 21 minus 21A minus 21B
+unknown,NA,8,Cuadro 21 minus 21A minus 21B (age unknown)

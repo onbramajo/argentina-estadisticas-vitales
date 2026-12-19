@@ -1,0 +1,217 @@
+"year","sex","cause","asdr_per_100k"
+2022,"male","COVID-19",69.5319275320614
+2022,"male","Sepsis",37.8476141052998
+2022,"male","Other infectious",9.43077453933821
+2022,"male","Neoplasms",161.840269711002
+2022,"male","Diabetes, nutritional, metabolic",34.3069434406779
+2022,"male","Nervous, mental, Alzheimer",9.53116297111882
+2022,"male","Ischaemic heart disease",74.3851363250465
+2022,"male","Heart failure",70.478129037821
+2022,"male","Cerebrovascular",50.0198344794934
+2022,"male","Other circulatory",99.8922469990104
+2022,"male","Pneumonia and influenza",104.653232127652
+2022,"male","Other respiratory",93.0629627225737
+2022,"male","Digestive and liver",23.0511140897455
+2022,"male","Urinary",40.0081674650263
+2022,"male","Maternal, perinatal, congenital",8.69519233210661
+2022,"male","External causes",59.5732682290473
+2022,"male","Other defined causes",49.12563412219
+2022,"male","Ill-defined (R00-R99)",72.644584816218
+2022,"female","COVID-19",40.1954917581013
+2022,"female","Sepsis",27.8451366407737
+2022,"female","Other infectious",5.36303321020352
+2022,"female","Neoplasms",117.63499307944
+2022,"female","Diabetes, nutritional, metabolic",23.5349196786707
+2022,"female","Nervous, mental, Alzheimer",10.4871943705738
+2022,"female","Ischaemic heart disease",37.5288956932327
+2022,"female","Heart failure",54.6399534056384
+2022,"female","Cerebrovascular",32.8595312634704
+2022,"female","Other circulatory",70.5150204553484
+2022,"female","Pneumonia and influenza",73.3749704851596
+2022,"female","Other respiratory",64.7131365442158
+2022,"female","Digestive and liver",9.3554633106744
+2022,"female","Urinary",28.2678844107159
+2022,"female","Maternal, perinatal, congenital",8.3243918066953
+2022,"female","External causes",19.1537701016664
+2022,"female","Other defined causes",36.2768190116351
+2022,"female","Ill-defined (R00-R99)",48.7366871457553
+2022,"both","COVID-19",51.6997955092316
+2022,"both","Sepsis",31.9731546015712
+2022,"both","Other infectious",7.24603456260948
+2022,"both","Neoplasms",134.343171459927
+2022,"both","Diabetes, nutritional, metabolic",28.1192959559476
+2022,"both","Nervous, mental, Alzheimer",10.367269911146
+2022,"both","Ischaemic heart disease",53.4056373281887
+2022,"both","Heart failure",61.5967125935495
+2022,"both","Cerebrovascular",40.2379257015502
+2022,"both","Other circulatory",83.3218111340924
+2022,"both","Pneumonia and influenza",85.7797839710649
+2022,"both","Other respiratory",76.1299646851728
+2022,"both","Digestive and liver",15.5476535798976
+2022,"both","Urinary",32.9181953043225
+2022,"both","Maternal, perinatal, congenital",8.52270652114282
+2022,"both","External causes",38.5884395208305
+2022,"both","Other defined causes",41.8462289158656
+2022,"both","Ill-defined (R00-R99)",59.1127294620059
+2023,"male","COVID-19",6.48573499898095
+2023,"male","Sepsis",40.4407428905453
+2023,"male","Other infectious",10.0340064703089
+2023,"male","Neoplasms",159.063308787081
+2023,"male","Diabetes, nutritional, metabolic",29.866962928231
+2023,"male","Nervous, mental, Alzheimer",8.60094098051026
+2023,"male","Ischaemic heart disease",65.8389483902063
+2023,"male","Heart failure",62.5618968019775
+2023,"male","Cerebrovascular",45.6091338172817
+2023,"male","Other circulatory",93.6367096005139
+2023,"male","Pneumonia and influenza",92.410491988133
+2023,"male","Other respiratory",84.5855312642316
+2023,"male","Digestive and liver",21.6857346696761
+2023,"male","Urinary",37.7439943591694
+2023,"male","Maternal, perinatal, congenital",8.27657869470798
+2023,"male","External causes",59.3358294433173
+2023,"male","Other defined causes",46.2497557320736
+2023,"male","Ill-defined (R00-R99)",65.849172100944
+2023,"female","COVID-19",3.7099653087696
+2023,"female","Sepsis",29.1546089444255
+2023,"female","Other infectious",5.72051038429649
+2023,"female","Neoplasms",117.909798281159
+2023,"female","Diabetes, nutritional, metabolic",19.7266326522598
+2023,"female","Nervous, mental, Alzheimer",8.32957577559417
+2023,"female","Ischaemic heart disease",31.3630521462004
+2023,"female","Heart failure",45.8761789280521
+2023,"female","Cerebrovascular",29.2023429360393
+2023,"female","Other circulatory",64.0663637492164
+2023,"female","Pneumonia and influenza",64.2360428227555
+2023,"female","Other respiratory",58.8529482954357
+2023,"female","Digestive and liver",9.13060609369793
+2023,"female","Urinary",26.9572182250607
+2023,"female","Maternal, perinatal, congenital",7.91312291875866
+2023,"female","External causes",19.2425208578945
+2023,"female","Other defined causes",34.9108807118924
+2023,"female","Ill-defined (R00-R99)",44.3937400451787
+2023,"both","COVID-19",4.759706932907
+2023,"both","Sepsis",33.8075155620748
+2023,"both","Other infectious",7.67905519821306
+2023,"both","Neoplasms",133.410947688161
+2023,"both","Diabetes, nutritional, metabolic",24.0889924807634
+2023,"both","Nervous, mental, Alzheimer",8.59174563932282
+2023,"both","Ischaemic heart disease",46.2967219860742
+2023,"both","Heart failure",53.1747239181972
+2023,"both","Cerebrovascular",36.2037201230224
+2023,"both","Other circulatory",76.7250181477276
+2023,"both","Pneumonia and influenza",75.4190799700064
+2023,"both","Other respiratory",69.2456828749689
+2023,"both","Digestive and liver",14.7729089403327
+2023,"both","Urinary",31.2338850336014
+2023,"both","Maternal, perinatal, congenital",8.09742763277063
+2023,"both","External causes",38.6744300907944
+2023,"both","Other defined causes",39.778437535638
+2023,"both","Ill-defined (R00-R99)",53.7892034652963
+2024,"male","COVID-19",2.27356928820323
+2024,"male","Sepsis",43.6245677050554
+2024,"male","Other infectious",12.6825333408826
+2024,"male","Neoplasms",156.015373361698
+2024,"male","Diabetes, nutritional, metabolic",31.7724769178831
+2024,"male","Nervous, mental, Alzheimer",7.96699397408985
+2024,"male","Ischaemic heart disease",67.6064339863714
+2024,"male","Heart failure",64.6799703809071
+2024,"male","Cerebrovascular",46.9586112240392
+2024,"male","Other circulatory",96.2860160758702
+2024,"male","Pneumonia and influenza",102.156219065819
+2024,"male","Other respiratory",94.0736449975193
+2024,"male","Digestive and liver",19.929992038078
+2024,"male","Urinary",37.8883949858861
+2024,"male","Maternal, perinatal, congenital",8.56346133986408
+2024,"male","External causes",58.7110186959316
+2024,"male","Other defined causes",48.3714249674435
+2024,"male","Ill-defined (R00-R99)",73.8630873879848
+2024,"female","COVID-19",1.26126203278388
+2024,"female","Sepsis",31.7347308990478
+2024,"female","Other infectious",7.4488455053938
+2024,"female","Neoplasms",116.628625416481
+2024,"female","Diabetes, nutritional, metabolic",20.7589176404673
+2024,"female","Nervous, mental, Alzheimer",8.24916209891985
+2024,"female","Ischaemic heart disease",32.7139795033841
+2024,"female","Heart failure",48.0294045746261
+2024,"female","Cerebrovascular",30.0966073578723
+2024,"female","Other circulatory",67.2755661554659
+2024,"female","Pneumonia and influenza",73.8808406534446
+2024,"female","Other respiratory",65.6572661861384
+2024,"female","Digestive and liver",9.05471465986546
+2024,"female","Urinary",27.2092063339769
+2024,"female","Maternal, perinatal, congenital",8.3635519610033
+2024,"female","External causes",19.527978086678
+2024,"female","Other defined causes",36.0344525805371
+2024,"female","Ill-defined (R00-R99)",51.2611227683925
+2024,"both","COVID-19",1.65729852397459
+2024,"both","Sepsis",36.6068532111099
+2024,"both","Other infectious",9.78426104122682
+2024,"both","Neoplasms",131.283372237829
+2024,"both","Diabetes, nutritional, metabolic",25.4218693361669
+2024,"both","Nervous, mental, Alzheimer",8.29785561964546
+2024,"both","Ischaemic heart disease",47.8384131099201
+2024,"both","Heart failure",55.2653551682919
+2024,"both","Cerebrovascular",37.2351279860136
+2024,"both","Other circulatory",79.77057448722
+2024,"both","Pneumonia and influenza",85.2131502972714
+2024,"both","Other respiratory",77.1330487719414
+2024,"both","Digestive and liver",13.924419960998
+2024,"both","Urinary",31.5171334088112
+2024,"both","Maternal, perinatal, congenital",8.47222715083323
+2024,"both","External causes",38.3661000139259
+2024,"both","Other defined causes",41.3458812171873
+2024,"both","Ill-defined (R00-R99)",61.1314101474332
+2025,"male","COVID-19",0.550401588407776
+2025,"male","Sepsis",43.084100263994
+2025,"male","Other infectious",9.22353884124458
+2025,"male","Neoplasms",150.959469622222
+2025,"male","Diabetes, nutritional, metabolic",28.5140572866983
+2025,"male","Nervous, mental, Alzheimer",6.7828853665647
+2025,"male","Ischaemic heart disease",62.0253007796433
+2025,"male","Heart failure",59.8379232436836
+2025,"male","Cerebrovascular",42.9617803891035
+2025,"male","Other circulatory",84.6247005797019
+2025,"male","Pneumonia and influenza",91.4262481642283
+2025,"male","Other respiratory",85.6076955141337
+2025,"male","Digestive and liver",19.566106745148
+2025,"male","Urinary",36.4431562142413
+2025,"male","Maternal, perinatal, congenital",7.79804864856734
+2025,"male","External causes",57.6322858375346
+2025,"male","Other defined causes",44.6088184994254
+2025,"male","Ill-defined (R00-R99)",72.3615286755617
+2025,"female","COVID-19",0.340583733543498
+2025,"female","Sepsis",30.9072937227018
+2025,"female","Other infectious",4.68985397396599
+2025,"female","Neoplasms",113.435582799395
+2025,"female","Diabetes, nutritional, metabolic",18.0848729057196
+2025,"female","Nervous, mental, Alzheimer",7.1682049599334
+2025,"female","Ischaemic heart disease",28.781003538198
+2025,"female","Heart failure",42.7515761971043
+2025,"female","Cerebrovascular",27.9632740364163
+2025,"female","Other circulatory",56.435221367734
+2025,"female","Pneumonia and influenza",65.0473683580586
+2025,"female","Other respiratory",61.5632395219366
+2025,"female","Digestive and liver",9.31531369694884
+2025,"female","Urinary",24.2039320328827
+2025,"female","Maternal, perinatal, congenital",7.64297532411041
+2025,"female","External causes",18.5596090266519
+2025,"female","Other defined causes",33.5582962340674
+2025,"female","Ill-defined (R00-R99)",49.7268325434867
+2025,"both","COVID-19",0.422362819617756
+2025,"both","Sepsis",35.9824021373558
+2025,"both","Other infectious",6.80195389459129
+2025,"both","Neoplasms",127.599921967053
+2025,"both","Diabetes, nutritional, metabolic",22.5161536363217
+2025,"both","Nervous, mental, Alzheimer",7.18444806164788
+2025,"both","Ischaemic heart disease",43.2298746149809
+2025,"both","Heart failure",50.2655683348598
+2025,"both","Cerebrovascular",34.5027517282321
+2025,"both","Other circulatory",68.6735980707532
+2025,"both","Pneumonia and influenza",75.7597979770895
+2025,"both","Other respiratory",71.4095145967447
+2025,"both","Digestive and liver",13.9499001145555
+2025,"both","Urinary",29.0929012683925
+2025,"both","Maternal, perinatal, congenital",7.72378576519891
+2025,"both","External causes",37.443012395248
+2025,"both","Other defined causes",38.3807742383436
+2025,"both","Ill-defined (R00-R99)",59.5575525827454

@@ -1,0 +1,163 @@
+"sex","period","cause","contribution"
+"male","2022-2023","COVID-19",0.638432840860336
+"male","2022-2023","Sepsis",-0.0320705469466575
+"male","2022-2023","Other infectious",-0.00574210670527695
+"male","2022-2023","Neoplasms",0.0169277664660706
+"male","2022-2023","Diabetes, nutritional, metabolic",0.0479878565743707
+"male","2022-2023","Nervous, mental, Alzheimer",0.00883878687998836
+"male","2022-2023","Ischaemic heart disease",0.0746151871181639
+"male","2022-2023","Heart failure",0.0587323095528699
+"male","2022-2023","Cerebrovascular",0.0447010398349623
+"male","2022-2023","Other circulatory",0.0606986157575483
+"male","2022-2023","Pneumonia and influenza",0.119019485034951
+"male","2022-2023","Other respiratory",0.0885837037749144
+"male","2022-2023","Digestive and liver",0.0245880269502302
+"male","2022-2023","Urinary",0.021998421053885
+"male","2022-2023","Maternal, perinatal, congenital",0.016793330283777
+"male","2022-2023","External causes",0.00212130979776285
+"male","2022-2023","Other defined causes",0.0424438645487551
+"male","2022-2023","Ill-defined (R00-R99)",0.0700154651437024
+"male","2023-2024","COVID-19",0.0411589039191664
+"male","2023-2024","Sepsis",-0.0269125714447727
+"male","2023-2024","Other infectious",-0.0423170213441905
+"male","2023-2024","Neoplasms",0.0566248255414744
+"male","2023-2024","Diabetes, nutritional, metabolic",-0.0192020295451579
+"male","2023-2024","Nervous, mental, Alzheimer",0.00936129331463817
+"male","2023-2024","Ischaemic heart disease",-0.0118974104416463
+"male","2023-2024","Heart failure",-0.0153755325288183
+"male","2023-2024","Cerebrovascular",-0.0145874639421943
+"male","2023-2024","Other circulatory",-0.0215140779290847
+"male","2023-2024","Pneumonia and influenza",-0.0874088154547731
+"male","2023-2024","Other respiratory",-0.0982311827942798
+"male","2023-2024","Digestive and liver",0.0334407788949942
+"male","2023-2024","Urinary",-0.000577071472710116
+"male","2023-2024","Maternal, perinatal, congenital",-0.0577371847159861
+"male","2023-2024","External causes",0.0620056526800721
+"male","2023-2024","Other defined causes",-0.0284347545678232
+"male","2023-2024","Ill-defined (R00-R99)",-0.0682799342451378
+"male","2024-2025","COVID-19",0.0185414534159495
+"male","2024-2025","Sepsis",0.00064793976058153
+"male","2024-2025","Other infectious",0.0476409608163017
+"male","2024-2025","Neoplasms",0.0509177829549345
+"male","2024-2025","Diabetes, nutritional, metabolic",0.0355932604949158
+"male","2024-2025","Nervous, mental, Alzheimer",0.0083116902057941
+"male","2024-2025","Ischaemic heart disease",0.0517739806839988
+"male","2024-2025","Heart failure",0.0368377762431622
+"male","2024-2025","Cerebrovascular",0.0339795502941474
+"male","2024-2025","Other circulatory",0.0985311956913085
+"male","2024-2025","Pneumonia and influenza",0.0891314349244566
+"male","2024-2025","Other respiratory",0.0854353665148088
+"male","2024-2025","Digestive and liver",-0.000777336750641833
+"male","2024-2025","Urinary",0.00998882753959923
+"male","2024-2025","Maternal, perinatal, congenital",0.0491432899379289
+"male","2024-2025","External causes",-0.00345664669316805
+"male","2024-2025","Other defined causes",0.0407996921457848
+"male","2024-2025","Ill-defined (R00-R99)",0.0205995329885406
+"female","2022-2023","COVID-19",0.575609774585189
+"female","2022-2023","Sepsis",-0.0229906099176914
+"female","2022-2023","Other infectious",-0.0114180003936668
+"female","2022-2023","Neoplasms",-0.0105284243947062
+"female","2022-2023","Diabetes, nutritional, metabolic",0.0615194435177968
+"female","2022-2023","Nervous, mental, Alzheimer",0.0276663548318718
+"female","2022-2023","Ischaemic heart disease",0.0805170317569279
+"female","2022-2023","Heart failure",0.116611054708299
+"female","2022-2023","Cerebrovascular",0.0503766868975819
+"female","2022-2023","Other circulatory",0.0795960290458754
+"female","2022-2023","Pneumonia and influenza",0.140666121255463
+"female","2022-2023","Other respiratory",0.0904970325318845
+"female","2022-2023","Digestive and liver",0.00246878008294448
+"female","2022-2023","Urinary",0.0196825265395215
+"female","2022-2023","Maternal, perinatal, congenital",0.0155271591604332
+"female","2022-2023","External causes",0.00532643590515784
+"female","2022-2023","Other defined causes",0.0225775600618237
+"female","2022-2023","Ill-defined (R00-R99)",0.0743591708569062
+"female","2023-2024","COVID-19",0.0408093540562663
+"female","2023-2024","Sepsis",-0.0406402364482902
+"female","2023-2024","Other infectious",-0.0399330903048616
+"female","2023-2024","Neoplasms",0.0213992118725395
+"female","2023-2024","Diabetes, nutritional, metabolic",-0.0204696081553835
+"female","2023-2024","Nervous, mental, Alzheimer",0.0017838512454751
+"female","2023-2024","Ischaemic heart disease",-0.012860238169145
+"female","2023-2024","Heart failure",-0.0314620959390531
+"female","2023-2024","Cerebrovascular",-0.0174721214112622
+"female","2023-2024","Other circulatory",-0.0460117608986294
+"female","2023-2024","Pneumonia and influenza",-0.136846437730233
+"female","2023-2024","Other respiratory",-0.106569416323634
+"female","2023-2024","Digestive and liver",0.00497052859655868
+"female","2023-2024","Urinary",0.00030735381674802
+"female","2023-2024","Maternal, perinatal, congenital",-0.0461826286945246
+"female","2023-2024","External causes",0.00601568315579498
+"female","2023-2024","Other defined causes",-0.0174935747692364
+"female","2023-2024","Ill-defined (R00-R99)",-0.0971164892758611
+"female","2024-2025","COVID-19",0.0154138621988915
+"female","2024-2025","Sepsis",0.017473757322259
+"female","2024-2025","Other infectious",0.0659679951470064
+"female","2024-2025","Neoplasms",0.0689257573532379
+"female","2024-2025","Diabetes, nutritional, metabolic",0.043956456737243
+"female","2024-2025","Nervous, mental, Alzheimer",0.0155293792632264
+"female","2024-2025","Ischaemic heart disease",0.0521623395328447
+"female","2024-2025","Heart failure",0.0808815109090623
+"female","2024-2025","Cerebrovascular",0.0386474771634313
+"female","2024-2025","Other circulatory",0.167623551251882
+"female","2024-2025","Pneumonia and influenza",0.125549332431666
+"female","2024-2025","Other respiratory",0.067306636977164
+"female","2024-2025","Digestive and liver",-0.00678360477140158
+"female","2024-2025","Urinary",0.0437901386309754
+"female","2024-2025","Maternal, perinatal, congenital",0.035748954979716
+"female","2024-2025","External causes",0.0154037137889459
+"female","2024-2025","Other defined causes",0.04274181569789
+"female","2024-2025","Ill-defined (R00-R99)",0.0224069763010457
+"both","2022-2023","COVID-19",0.623713570246371
+"both","2022-2023","Sepsis",-0.0284469653953545
+"both","2022-2023","Other infectious",-0.00854636797599486
+"both","2022-2023","Neoplasms",0.00407751878345723
+"both","2022-2023","Diabetes, nutritional, metabolic",0.0554109329468177
+"both","2022-2023","Nervous, mental, Alzheimer",0.0186013439529756
+"both","2022-2023","Ischaemic heart disease",0.0794695903312602
+"both","2022-2023","Heart failure",0.0885997636022257
+"both","2022-2023","Cerebrovascular",0.0486628550664901
+"both","2022-2023","Other circulatory",0.0721494550375073
+"both","2022-2023","Pneumonia and influenza",0.132323687801192
+"both","2022-2023","Other respiratory",0.0914242305289608
+"both","2022-2023","Digestive and liver",0.0146229809619066
+"both","2022-2023","Urinary",0.0212945094635968
+"both","2022-2023","Maternal, perinatal, congenital",0.0164634637666765
+"both","2022-2023","External causes",0.00306741567106856
+"both","2022-2023","Other defined causes",0.0336981933118909
+"both","2022-2023","Ill-defined (R00-R99)",0.0739118852252775
+"both","2023-2024","COVID-19",0.0418111301999065
+"both","2023-2024","Sepsis",-0.034554080458625
+"both","2023-2024","Other infectious",-0.0419521207040633
+"both","2023-2024","Neoplasms",0.0405935371379117
+"both","2023-2024","Diabetes, nutritional, metabolic",-0.0201523935086191
+"both","2023-2024","Nervous, mental, Alzheimer",0.00574257201940782
+"both","2023-2024","Ischaemic heart disease",-0.0133410040348146
+"both","2023-2024","Heart failure",-0.0236912782327834
+"both","2023-2024","Cerebrovascular",-0.0161496316187054
+"both","2023-2024","Other circulatory",-0.0348185173730121
+"both","2023-2024","Pneumonia and influenza",-0.115068933479221
+"both","2023-2024","Other respiratory",-0.10518253323007
+"both","2023-2024","Digestive and liver",0.0201543672357639
+"both","2023-2024","Urinary",-0.000704201193544189
+"both","2023-2024","Maternal, perinatal, congenital",-0.052551504107473
+"both","2023-2024","External causes",0.0355525289363556
+"both","2023-2024","Other defined causes",-0.0239101109788756
+"both","2023-2024","Ill-defined (R00-R99)",-0.0846354312830988
+"both","2024-2025","COVID-19",0.0174505221798478
+"both","2024-2025","Sepsis",0.0083759380760665
+"both","2024-2025","Other infectious",0.0570475683321368
+"both","2024-2025","Neoplasms",0.0591931840817635
+"both","2024-2025","Diabetes, nutritional, metabolic",0.0403406411461876
+"both","2024-2025","Nervous, mental, Alzheimer",0.0121030306421409
+"both","2024-2025","Ischaemic heart disease",0.0532663185490403
+"both","2024-2025","Heart failure",0.0588548919905239
+"both","2024-2025","Cerebrovascular",0.0363892740150921
+"both","2024-2025","Other circulatory",0.134807275597812
+"both","2024-2025","Pneumonia and influenza",0.108859930353226
+"both","2024-2025","Other respiratory",0.0780355650833859
+"both","2024-2025","Digestive and liver",-0.0037361504026146
+"both","2024-2025","Urinary",0.0269450144110888
+"both","2024-2025","Maternal, perinatal, congenital",0.0426296434605446
+"both","2024-2025","External causes",0.00516632905376234
+"both","2024-2025","Other defined causes",0.0423266507875381
+"both","2024-2025","Ill-defined (R00-R99)",0.0219060151040864
